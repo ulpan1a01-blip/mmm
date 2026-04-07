@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white p-5">
+    <div class="flex justify-between items-center mb-10">
+        <div class="flex items-center">
+            <div class="bg-red-600 p-2 rounded mr-3">
+                <div class="w-4 h-4 border-2 border-white"></div>
+            </div>
+            <span class="text-xl font-bold uppercase tracking-wider">Cogni
+Track</span>
+        </div>
+        <button class="bg-red-600 px-6 py-2 rounded text-sm font-bold">+Add Item</button>
+    </div>
+
+    <div class="grid grid-cols-12 gap-4">
+        <div class="col-span-8 bg-[#111] p-6 rounded-lg border border-gray-800">
+
+            <div class="flex justify-between mb-10">
+                <h3 class="text-lg font-medium">Hours Studied</h3>
+                <div class="text-gray-400 text-sm border border-gray-700 px-2 py-1 rounded">Last 7 Days</div>
+            </div>
+
+            <div class="flex items-end justify-between h-40 px-2">
+                <div class="flex flex-col items-center">
+                    <div class="w-12 bg-red-600 rounded-t" style="height: 70px;"></div>
+                    <p class="text-[10px] mt-2 text-gray-400">Apr 5</p>
+                </div>
+                 <div class="flex flex-col items-center">
+                    <div class="w-12 bg-red-600 rounded-t" style="height: 10px;"></div>
+                    <p class="text-[10px] mt-2 text-gray-400">Apr 6</p>
+                </div>
+                 <div class="flex flex-col items-center">
+                    <div class="w-12 bg-red-600 rounded-t" style="height: 40px;"></div>
+                    <p class="text-[10px] mt-2 text-gray-400">Apr 7</p>
+                </div> <div class="flex flex-col items-center">
+                    <div class="w-12 bg-red-600 rounded-t" style="height: 160px;"></div>
+                    <p class="text-[10px] mt-2 text-gray-400">Apr 5</p>
+                </div> <div class="flex flex-col items-center">
+                    <div class="w-12 bg-red-600 rounded-t" style="height: 35px;"></div>
+                    <p class="text-[10px] mt-2 text-gray-400">Apr 5</p>
+                </div> <div class="flex flex-col items-center">
+                    <div class="w-12 bg-red-600 rounded-t" style="height: 150px;"></div>
+                    <p class="text-[10px] mt-2 text-gray-400">Apr 5</p>
+                </div> <div class="flex flex-col items-center">
+                    <div class="w-12 bg-red-600 rounded-t" style="height: 140px;"></div>
+                    <p class="text-[10px] mt-2 text-gray-400">Apr 5</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-span-4 grid grid-cols-2 gap-4">
+
+            <div class="bg-[#111] p-4 rounded-lg border-l-4 border-red-600">
+                <p class="text-xs text-gray-500">Total Hours Studied</p>
+                <h4 class="text-2xl font-bold mt-2">57.4h</h4>
+            </div>
+
+              <div class="bg-[#111] p-4 rounded-lg border-l-4 border-red-600">
+                <p class="text-xs text-gray-500">Completion Rate</p>
+                <h4 class="text-2xl font-bold mt-2">54%</h4>
+            </div>
+
+            <div class="bg-[#111] p-4 rounded-lg border-l-4 border-red-600">
+                <p class="text-xs text-gray-500">Total Studies</p>
+                <h4 class="text-2xl font-bold mt-2">13</h4>
+            </div>
+
+              <div class="bg-[#111] p-4 rounded-lg border-l-4 border-red-600">
+                <p class="text-xs text-gray-500">Most Studied Category</p>
+                <h4 class="text-2xl font-bold mt-2">Program-
+                    ming</h4>
+            </div>
+        </div>
+
+        <div class="mt-8 bg-[#111] p-6 rounded-lg border border-gray-800 w-[1000px]">
+    
+    <h3 class="mb-6 font-bold text-white text-xl w-[1000px">Study Sessions</h3>
+
+    <div class="w-300 h-400 flex flex-col w-[1000px]">
+        
+        <div class="grid grid-cols-4 text-xs text-gray-500 uppercase border-b border-gray-800 pb-3 mb-2 font-semibold w-[1000px]">
+    <div>ITEM</div>
+    <div>CATEGORY</div>
+    <div>TIME STUDIED</div>
+    <div>COMPLETED</div>
+</div>
+
+        <div class="row-start-1 row-end-4 col-start-1 col-end-2 grid grid-cols-4 text-sm items-center py-4 border-b border-gray-900">
+            <div class="text-white">React Fundamentals</div>
+            <div>
+                <span class="bg-blue-600/20 text-blue-400 px-3 py-1 rounded-full text-[10px] border border-blue-900">
+                    Programming
+                </span>
+            </div>
+            <div class="text-gray-300">134 min</div>
+            <div>
+                <span class="text-green-500 font-medium">In Progress</span>
+            </div>
+        </div>
+
+        <div class="row-start-1 row-end-4 col-start-1 col-end-2 grid grid-cols-4 text-sm items-center py-4 border-b border-gray-900">
+            <div class="text-white">Quantum Mechanics</div>
+            <div>
+                <span class="bg-green-600/20 text-green-400 px-3 py-1 rounded-full text-[10px] border border-green-900">
+                    Mathematics
+                </span>
+            </div>
+            <div class="text-gray-300">225 min</div>
+            <div>
+                <span class="text-green-500 font-medium">In Progress</span>
+            </div>
+        </div>
+
+    </div>
+</div>
+</body>
+</html>
